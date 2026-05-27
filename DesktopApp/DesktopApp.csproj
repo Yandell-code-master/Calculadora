@@ -8,11 +8,19 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>DesktopApp</RootNamespace>
     <AssemblyName>KonohaCalculator</AssemblyName>
+    <ApplicationIcon>Resources\icon.ico</ApplicationIcon>
   </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="Resources\icon.ico">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
 
   <ItemGroup>
     <EmbeddedResource Include="Sounds\**\*" />
     <EmbeddedResource Include="Fonts\**\*" />
+    <EmbeddedResource Include="Resources\icon.ico" />
   </ItemGroup>
 
 </Project>

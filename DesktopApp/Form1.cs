@@ -29,10 +29,23 @@ namespace DesktopApp
         {
             InitializeComponent();
             CargarRecursos();
+            CargarIcono();
             CrearPanelDecorativo();
             CrearSeparador();
             AjustarLayout();
             AplicarTemaKonoha();
+        }
+
+        private void CargarIcono()
+        {
+            try
+            {
+                string resourceName = "DesktopApp.Resources.icon.ico";
+                using var stream = Assembly.GetExecutingAssembly().GetManifestResourceStream(resourceName);
+                if (stream != null)
+                    this.Icon = new Icon(stream);
+            }
+            catch { }
         }
 
         private string _rutaRecursos = "";

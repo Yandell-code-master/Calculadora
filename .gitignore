@@ -35,6 +35,10 @@ bld/
 .vscode/
 *.code-workspace
 
+## Publish output
+publish/
+publish-fd/
+
 ## Temp files
 *.tmp
 *.zip
